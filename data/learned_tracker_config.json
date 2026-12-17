@@ -1,0 +1,180 @@
+{
+  "trained_at": "2026-12-17 22:44:45",
+  "elapsed_sec": 278.4,
+  "learned_params": {
+    "nsa_beta_min": 0.28,
+    "nsa_alpha": 5.2,
+    "nsa_gamma": 1.5,
+    "oadt_scene_gain": 0.7,
+    "oadt_occ_gain": 0.25,
+    "ocm_weight": 0.1,
+    "diou_weight": 0.1,
+    "scale_weight": 0.06,
+    "match_thresh": 0.85,
+    "second_match_thresh": 0.62,
+    "ocr_thresh": 0.82
+  },
+  "calibration_before": {
+    "HOTA": 75.969,
+    "AssA": 72.24,
+    "DetA": 80.101,
+    "MOTA": 84.945,
+    "IDF1": 84.237,
+    "IDSW": 64,
+    "FPS": 133.8
+  },
+  "calibration_after": {
+    "HOTA": 76.867,
+    "AssA": 73.62,
+    "DetA": 80.534,
+    "MOTA": 85.542,
+    "IDF1": 85.522,
+    "IDSW": 57,
+    "FPS": 127.8
+  },
+  "unseen_val_before": {
+    "HOTA": 75.176,
+    "AssA": 68.533,
+    "DetA": 83.169,
+    "MOTA": 89.199,
+    "IDF1": 82.287,
+    "IDSW": 94,
+    "FPS": 116.8
+  },
+  "unseen_val_after": {
+    "HOTA": 76.109,
+    "AssA": 69.946,
+    "DetA": 83.395,
+    "MOTA": 89.472,
+    "IDF1": 83.768,
+    "IDSW": 87,
+    "FPS": 162.2
+  },
+  "history": [
+    {
+      "step": "initial",
+      "obj": 77.876,
+      "metrics": {
+        "HOTA": 75.969,
+        "AssA": 72.24,
+        "DetA": 80.101,
+        "MOTA": 84.945,
+        "IDF1": 84.237,
+        "IDSW": 64,
+        "FPS": 133.8
+      }
+    },
+    {
+      "step": "nsa_alpha",
+      "chosen": 5.2,
+      "obj": 77.876,
+      "metrics": {
+        "HOTA": 75.969,
+        "AssA": 72.24,
+        "DetA": 80.101,
+        "MOTA": 84.945,
+        "IDF1": 84.237,
+        "IDSW": 64,
+        "FPS": 133.8
+      }
+    },
+    {
+      "step": "nsa_beta_min",
+      "chosen": 0.28,
+      "obj": 78.3135,
+      "metrics": {
+        "HOTA": 76.381,
+        "AssA": 72.974,
+        "DetA": 80.157,
+        "MOTA": 84.949,
+        "IDF1": 84.738,
+        "IDSW": 62,
+        "FPS": 207.0
+      }
+    },
+    {
+      "step": "ocm_weight",
+      "chosen": 0.1,
+      "obj": 78.3135,
+      "metrics": {
+        "HOTA": 76.381,
+        "AssA": 72.974,
+        "DetA": 80.157,
+        "MOTA": 84.949,
+        "IDF1": 84.738,
+        "IDSW": 62,
+        "FPS": 207.0
+      }
+    },
+    {
+      "step": "oadt_scene_gain",
+      "chosen": 0.7,
+      "obj": 78.3135,
+      "metrics": {
+        "HOTA": 76.381,
+        "AssA": 72.974,
+        "DetA": 80.157,
+        "MOTA": 84.949,
+        "IDF1": 84.738,
+        "IDSW": 62,
+        "FPS": 207.0
+      }
+    },
+    {
+      "step": "diou_weight",
+      "chosen": 0.1,
+      "obj": 78.4296,
+      "metrics": {
+        "HOTA": 76.42,
+        "AssA": 73.043,
+        "DetA": 80.151,
+        "MOTA": 84.936,
+        "IDF1": 84.861,
+        "IDSW": 60,
+        "FPS": 130.0
+      }
+    },
+    {
+      "step": "match_thresh",
+      "chosen": 0.85,
+      "obj": 78.4296,
+      "metrics": {
+        "HOTA": 76.42,
+        "AssA": 73.043,
+        "DetA": 80.151,
+        "MOTA": 84.936,
+        "IDF1": 84.861,
+        "IDSW": 60,
+        "FPS": 130.0
+      }
+    },
+    {
+      "step": "second_match_thresh",
+      "chosen": 0.62,
+      "obj": 78.6873,
+      "metrics": {
+        "HOTA": 76.623,
+        "AssA": 73.216,
+        "DetA": 80.367,
+        "MOTA": 85.329,
+        "IDF1": 85.151,
+        "IDSW": 60,
+        "FPS": 124.8
+      }
+    },
+    {
+      "step": "ocr_thresh",
+      "chosen": 0.82,
+      "obj": 79.055,
+      "metrics": {
+        "HOTA": 76.867,
+        "AssA": 73.62,
+        "DetA": 80.534,
+        "MOTA": 85.542,
+        "IDF1": 85.522,
+        "IDSW": 57,
+        "FPS": 127.8
+      }
+    }
+  ]
+}

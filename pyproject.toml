@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ha-bytetrack"
+version = "1.0.0"
+description = "Hybrid Adaptive ByteTrack (HA-ByteTrack): Multi-Object Tracking with NSA-KF, OADT, OCM/OCR/ORU, DIoU, and Sparse Optical Flow CMC"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.24",
+    "scipy>=1.10",
+    "opencv-python-headless>=4.8",
+    "matplotlib>=3.7",
+    "pandas>=2.0",
+    "onnxruntime>=1.16",
+    "pillow>=10.0",
+    "nbformat>=5.9",
+]
+
+[project.scripts]
+ha-bytetrack = "ha_bytetrack.cli:main"
+ha-bytetrack-gui = "ha_bytetrack.gui:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src", "."]

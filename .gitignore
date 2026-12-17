@@ -1,0 +1,26 @@
+# Python / build caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Personal webcam snapshots & scratch demo runs
+results/snapshots/
+results/gui_tracked_output.mp4
+results/my_demo.mp4
+results/my_demo.txt
+results/fast_demo.mp4
+results/bt_demo.mp4
+results/oc_demo.mp4
+results/cli_tracked_demo.mp4
+results/cli_tracked_demo.txt

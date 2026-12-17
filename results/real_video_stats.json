@@ -1,0 +1,95 @@
+{
+  "video": "PETS2009-S2L1 (OpenCV vtest.avi)",
+  "resolution": [
+    768,
+    576
+  ],
+  "num_frames": 260,
+  "detector": "YOLOX-Nano (ONNX Runtime CPU)",
+  "native": {
+    "detector_fps_cpu": 5.11,
+    "avg_detections_per_frame": 8.82,
+    "low_score_det_fraction": 0.243,
+    "trackers": {
+      "ByteTrack": {
+        "frames": 260,
+        "unique_track_ids": 18,
+        "mean_track_length_frames": 90.5,
+        "median_track_length_frames": 75.5,
+        "max_track_length_frames": 243,
+        "long_tracks_ge30": 15,
+        "short_fragments_lt10": 1,
+        "internal_recovery_bridges": 11,
+        "avg_active_tracks_per_frame": 6.27,
+        "tracker_only_fps": 236.3
+      },
+      "OC-SORT": {
+        "frames": 260,
+        "unique_track_ids": 16,
+        "mean_track_length_frames": 107.56,
+        "median_track_length_frames": 93.0,
+        "max_track_length_frames": 249,
+        "long_tracks_ge30": 15,
+        "short_fragments_lt10": 0,
+        "internal_recovery_bridges": 34,
+        "avg_active_tracks_per_frame": 6.62,
+        "tracker_only_fps": 272.0
+      },
+      "HA-ByteTrack": {
+        "frames": 260,
+        "unique_track_ids": 14,
+        "mean_track_length_frames": 119.71,
+        "median_track_length_frames": 116.5,
+        "max_track_length_frames": 248,
+        "long_tracks_ge30": 13,
+        "short_fragments_lt10": 1,
+        "internal_recovery_bridges": 19,
+        "avg_active_tracks_per_frame": 6.45,
+        "tracker_only_fps": 117.5
+      }
+    }
+  },
+  "perturbed_shake_dim": {
+    "detector_fps_cpu": 5.43,
+    "avg_detections_per_frame": 10.0,
+    "low_score_det_fraction": 0.393,
+    "trackers": {
+      "ByteTrack": {
+        "frames": 260,
+        "unique_track_ids": 21,
+        "mean_track_length_frames": 73.67,
+        "median_track_length_frames": 57.0,
+        "max_track_length_frames": 234,
+        "long_tracks_ge30": 17,
+        "short_fragments_lt10": 0,
+        "internal_recovery_bridges": 40,
+        "avg_active_tracks_per_frame": 5.95,
+        "tracker_only_fps": 246.5
+      },
+      "OC-SORT": {
+        "frames": 260,
+        "unique_track_ids": 32,
+        "mean_track_length_frames": 48.16,
+        "median_track_length_frames": 28.5,
+        "max_track_length_frames": 207,
+        "long_tracks_ge30": 16,
+        "short_fragments_lt10": 6,
+        "internal_recovery_bridges": 60,
+        "avg_active_tracks_per_frame": 5.93,
+        "tracker_only_fps": 265.9
+      },
+      "HA-ByteTrack": {
+        "frames": 260,
+        "unique_track_ids": 15,
+        "mean_track_length_frames": 106.0,
+        "median_track_length_frames": 85.0,
+        "max_track_length_frames": 239,
+        "long_tracks_ge30": 14,
+        "short_fragments_lt10": 0,
+        "internal_recovery_bridges": 16,
+        "avg_active_tracks_per_frame": 6.12,
+        "tracker_only_fps": 67.9
+      }
+    }
+  }
+}
